@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+           background: #272933;
+
+            margin: 0;
+            color:white;
+        }
+        h1{
+            margin-top:20%;
+            margin-left:32%;
+
+        }
+        button{
+            
+            margin-left:42%;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="welcome"></h1>
+    <button style="width:150px; height:30px; border-radius: 15px; background-color: aqua; border: 0;"><a href="projectjs1.html" style="border: 0;text-decoration: none;  ">click to veiw</a></button>
+
+    <script>
+      const userName = prompt("Hey Buddy..Let me Know Your Name Your Please:");
+
+   
+    if (userName && userName.trim() !== "") {
+     
+      document.getElementById("welcome").textContent = "Hi," + userName +    "Welcome to my portfolio!";
+    
+     
+    } else {
+     
+      document.getElementById("welcome").textContent = "Welcome, Guest!";
+    }
+
+    </script>
+    
+</body>
+</html>

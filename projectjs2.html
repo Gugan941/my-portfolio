@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About me</title>
+    <style>
+        body{
+            background-color: rgb(58, 56, 56);
+        }
+        s{
+            color:white;
+        }
+        #s1{
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            column-gap: 20px;
+        }
+        #s1>div{
+            
+            margin: 0;
+            height:70vh;
+        }
+        #d1{
+            width:50%;
+        }
+        #d2{
+            width: 100%;
+        }
+       table {
+      width: 90%;
+      border-collapse:collapse;
+      margin: 20px auto;
+      font-family: Arial, sans-serif;
+      color:rgb(233, 224, 222);
+      margin-top: 10%;
+      box-shadow:10px 10px 100px white;
+      height:40vh;
+    }
+    th, td {
+      border: 1px solid #e697ca;
+      padding: 10px;
+      text-align: center;
+      background-color:black;
+    }
+    th {
+      background-color: #c08d8d;
+    }
+    caption {
+      font-size: 1.5em;
+      margin-bottom:10px;
+      font-weight: bold;
+      color:white;
+      text-shadow:10px 10px 100px white;
+    }
+    #n1{
+        display: none;
+    }
+    .container{
+        width:95%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        background-color:rgb(78, 77, 77);
+        color:black;
+        text-align: center;
+        height:50vh;
+       margin-top: 8%;
+       margin-left: 3%;
+        box-shadow:0 0 10px white;
+    }
+    .item{
+        background-color:rgb(167, 162, 137);
+        width:75%;
+        height:30px;
+        padding:10px;
+        margin-left:30px;
+       align-self: center;
+       border-radius: 15px;
+       box-shadow:0 0 10px white;
+       font-style: oblique;
+       font-weight: bold;
+
+    }
+    .label{
+        color:blue;
+        display: block;
+        font-size:1.1em;
+    }
+    #n2{
+       display: none;
+    }
+    .container1{
+        width:90%;
+        height:50vh;
+        
+       margin-top:8%;
+       margin-left:5%;
+       box-shadow:0 0 10px rgb(234, 244, 234);
+    }
+    #n3{
+        display:none;
+    }
+
+       
+    </style>
+</head>
+
+<body>
+    <section>
+    <h1 style="color:white; margin-left:32rem; border:7px solid white; width:250px; padding-left:110px; border-radius:15px;">About me</h1>
+    <p style="color:white; margin-left:20rem; margin-right: 20rem; font-size:sm;">Hi, my name is Gugan. I am from Redhills, Chennai. I have completed a B.Sc. in Physics from Madras University. I come from a nuclear family. I am currently working as a Frontend Developer and learning Java Full Stack Development (FSD).</p>
+   
+</section>
+<section id="s1">
+    <div id="d1">
+        <h1 style="color:white;margin-left:10%;">| Education |</h1>
+        <button onclick="first()" style="background-color: gray; border: 0; width:25%; border-radius:15px; margin-left: 40%;height:3%;" >cilck to view</button><br><br><br><br><br>
+        <h1 style="color:white;margin-left:10%;">| Personal Details |</h1>
+        <button  onclick="second()"      style="background-color: gray; border: 0; width:25%; border-radius:15px; margin-left: 40%;height:3%;" >cilck to view</button><br><br><br><br><br>
+        <h1 style="color:white;margin-left:10%;">| Certificates |</h1>
+       
+        <button onclick="third()" style="background-color: gray; border: 0; width:25%; border-radius:15px; margin-left: 40%;height:3%;" >cilck to view</button>
+    </div>
+    <div id="d2">
+
+        <div id="n1">
+            <table>
+    <caption>Educational Qualifications</caption>
+    <tr>
+      <th>Academic</th>
+      <th>Academy</th>
+      <th>Percentage</th>
+    </tr>
+    <tr>
+      <td>SSC</td>
+      <td>St'Marys Higher Secondary School</td>
+      <td>85%</td>
+    </tr>
+    <tr>
+      <td>HSC</td>
+      <td>Sri Kulapathy Balaih Matriculation School</td>
+      <td>80%</td>
+    </tr>
+    <tr>
+      <td>UG/Bsc Physics</td>
+      <td>Madras University</td>
+      <td>75%</td>
+    </tr>
+    <tr>
+        <td>Java FSD</td>
+        <td>IT Vedant</td>
+        <td>90%</td>
+    </tr>
+  </table>
+
+        </div>
+        <div id="n2">
+            
+            <div class="container">
+               
+                <div class="item">
+                    <span class="label">Full Name</span>
+                    GUGAN S
+                </div>
+                <div class="item">
+                    <span class="label">Date Of Birth</span>
+                    25-09-2004
+                </div>
+                <div class="item">
+                    <span class="label">Gender</span>
+                    Male
+                </div>
+                <div class="item">
+                    <span class="label">Phone Number</span>
+                    +91 9360222232
+                </div>
+                <div class="item">
+                    <span class="label">Gmail</span>
+                    gugans941@gmail.com
+                </div>
+                <div class="item">
+                    <span class="label">Address</span>
+                    Redhills-52
+                </div>
+                <div class="item">
+                    <span class="label">Father Name</span>
+                    N.Sugumaran
+                </div>
+                <div class="item">
+                    <span class="label">Matrial Status</span>
+                    Unmaried
+                </div>
+
+            </div>
+            
+            
+        </div>
+        <div id="n3">
+                <div class="container1"><img src="WhatsApp Image 2025-09-23 at 12.53.59.jpeg" style="width:100%; height:50vh;"></div>
+            </div>
+    </div>
+</section>
+<script>
+   function first(){
+    let a=document.getElementById("n1")
+    let b=document.getElementById("n2")
+     let c=document.getElementById("n3")
+    a.style.display="flex"
+    b.style.display="none"
+    c.style.display="none"
+   }
+   function second(){
+    let a=document.getElementById("n2")
+     let b=document.getElementById("n1")
+      let c=document.getElementById("n3")
+    a.style.display="flex"
+     b.style.display="none"
+    c.style.display="none"
+   }
+   function third(){
+    let a=document.getElementById("n3")
+    let b=document.getElementById("n1")
+    let c=document.getElementById("n2")
+      a.style.display="flex"
+     b.style.display="none"
+    c.style.display="none"
+    
+   }
+</script>
+   
+</body>
+</html>
